@@ -20,7 +20,7 @@ let state = {
 
 const STORAGE_KEY = 'cmdb_exam_state_v3';
 const EXAM_TIME = 90 * 60;
-const EXAM_Q_COUNT = 75;
+const EXAM_Q_COUNT = 60;
 const letters = 'ABCDEFGHIJKLMNO';
 
 // Track which left row is currently selected (waiting for a right click)
@@ -262,6 +262,7 @@ function buildCard(q, num) {
       <span class="q-status-icon" id="status-${q.id}"></span>
     </div>
     <div class="q-text">${q.text}</div>
+    ${q.image ? `<div class="q-image"><img src="${q.image}" alt="${q.imageAlt || 'Question image'}"></div>` : ''}
     ${bodyHTML}
     <div class="explanation" id="exp-${q.id}"></div>`;
 
@@ -687,7 +688,7 @@ function setMode(mode) {
   render();
   if (mode === 'exam') {
     startTimer();
-    showToast('🎯 Exam Mode: 75 questions, 90 minutes');
+    showToast('🎯 Exam Mode: 60 questions, 90 minutes');
   } else {
     showToast('📚 Practice Mode: All questions with explanations');
   }
