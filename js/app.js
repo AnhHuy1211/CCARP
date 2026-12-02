@@ -18,7 +18,7 @@ let state = {
   examStarted: false,
 };
 
-const STORAGE_KEY = 'cmdb_exam_state_v3';
+const STORAGE_KEY = 'cmdb_exam_state_v4';
 const EXAM_TIME = 90 * 60;
 const EXAM_Q_COUNT = 60;
 const letters = 'ABCDEFGHIJKLMNO';
