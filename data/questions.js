@@ -2,7 +2,7 @@
 const QUESTIONS = [
   {
     "id": 1,
-    "section": "Lesson 1",
+    "section": "Tools, MCP & Claude Code",
     "text": "Your Claude agent has access to a tool that retrieves customer records. A teammate has noticed that the agent occasionally calls the tool with arguments the schema does not declare, and the tool's downstream service returns an error each time. The teammate proposes loosening the schema so the tool accepts whatever arguments the model produces.\n\nHow would you respond?",
     "type": "single",
     "options": [
@@ -18,7 +18,7 @@ const QUESTIONS = [
   },
   {
     "id": 2,
-    "section": "Lesson 1",
+    "section": "Agent & Workflow Architecture",
     "text": "A new agent your team built handles customer support tickets, but it routinely gets confused when a single ticket spans billing, shipping, and product issues. The agent often loses track of which sub-issue it has already addressed and revisits the same one. The team is considering architectural changes.\n\nWhat architectural change would you recommend?",
     "type": "single",
     "options": [
@@ -34,7 +34,7 @@ const QUESTIONS = [
   },
   {
     "id": 3,
-    "section": "Lesson 1",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application is hitting context window limits when processing long customer service transcripts. A junior developer suggests increasing the temperature parameter to fix the issue.\n\nHow would you respond?",
     "type": "single",
     "options": [
@@ -50,7 +50,7 @@ const QUESTIONS = [
   },
   {
     "id": 4,
-    "section": "Lesson 1",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are running Claude Code as part of an automated continuous integration pipeline. The pipeline needs Claude Code to execute a set of well-defined tasks without prompting for confirmation, and the output needs to be captured for downstream processing.\n\nHow would you configure the pipeline?",
     "type": "single",
     "options": [
@@ -66,7 +66,7 @@ const QUESTIONS = [
   },
   {
     "id": 5,
-    "section": "Lesson 1",
+    "section": "Prompt & Context Engineering",
     "text": "Your application uses the Messages API to handle multi-turn conversations. Each new turn resends the entire conversation history, and your token costs are growing as conversations get longer. You suspect there is a more efficient approach.\n\nHow would you address this?",
     "type": "single",
     "options": [
@@ -82,7 +82,7 @@ const QUESTIONS = [
   },
   {
     "id": 6,
-    "section": "Lesson 1",
+    "section": "Prompt & Context Engineering",
     "text": "You are designing a Claude application that will require structured JSON output for downstream processing. The output schema is well-defined, and downstream systems will reject malformed JSON.Your application design would ...",
     "type": "single",
     "options": [
@@ -98,7 +98,7 @@ const QUESTIONS = [
   },
   {
     "id": 7,
-    "section": "Lesson 1",
+    "section": "Testing & Operations",
     "text": "The Claude application your team built has grown over six months, and the prompt-handling code has accumulated duplication and tangled control flow. The functionality is working, but new features are getting harder to add.\n\nHow would you address this?",
     "type": "single",
     "options": [
@@ -114,7 +114,7 @@ const QUESTIONS = [
   },
   {
     "id": 8,
-    "section": "Lesson 1",
+    "section": "Agent & Workflow Architecture",
     "text": "You are designing a multi-step Claude workflow where some steps must reason without seeing the full prior conversation history. The team wants to keep specific context isolated to specific steps. The context engineering technique you would use is...",
     "type": "single",
     "options": [
@@ -130,7 +130,7 @@ const QUESTIONS = [
   },
   {
     "id": 9,
-    "section": "Lesson 1",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are building an MCP server that exposes several internal data sources as MCP resources. The server needs to be deployed so multiple Claude applications can integrate with it.\n\nHow would you approach the build and deployment?",
     "type": "single",
     "options": [
@@ -146,7 +146,7 @@ const QUESTIONS = [
   },
   {
     "id": 10,
-    "section": "Lesson 1",
+    "section": "Security & Guardrails",
     "text": "Your Claude agent's hooks are currently triggered for every action, which slows down the agent significantly even when actions pose no risk. The team wants to scope hooks more carefully.\n\nHow would you scope the hooks?",
     "type": "single",
     "options": [
@@ -162,7 +162,7 @@ const QUESTIONS = [
   },
   {
     "id": 11,
-    "section": "Lesson 1",
+    "section": "Testing & Operations",
     "text": "A teammate has submitted a pull request that adds a Claude-powered feature to your service. The code works, but the prompt and model selection are hard-coded inline, error handling is missing, and there are no tests for the integration.\n\nWhat would you request during code review?",
     "type": "single",
     "options": [
@@ -178,7 +178,7 @@ const QUESTIONS = [
   },
   {
     "id": 12,
-    "section": "Lesson 1",
+    "section": "Security & Guardrails",
     "text": "Your Claude application receives untrusted input from external sources. The team is establishing how the application should treat this untrusted input. Untrusted input would be...",
     "type": "single",
     "options": [
@@ -194,7 +194,7 @@ const QUESTIONS = [
   },
   {
     "id": 13,
-    "section": "Lesson 1",
+    "section": "Tools, MCP & Claude Code",
     "text": "A teammate has asked you to explain when a Skill would be the right choice over an MCP server. The teammate is unsure how the two differ in practice when both can be reused across teams.\n\nHow would you explain the distinction?",
     "type": "single",
     "options": [
@@ -210,7 +210,7 @@ const QUESTIONS = [
   },
   {
     "id": 14,
-    "section": "Lesson 1",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application runs long agentic workflows where the agent makes many tool calls, and the conversation history grows quickly. After about 20 tool calls, you notice the agent's responses become less focused and sometimes ignore earlier task constraints.\n\nHow would you address this?",
     "type": "single",
     "options": [
@@ -226,7 +226,7 @@ const QUESTIONS = [
   },
   {
     "id": 15,
-    "section": "Lesson 1",
+    "section": "Testing & Operations",
     "text": "Your team is preparing to roll out a configuration change that updates several prompt versions across a Claude application used by multiple downstream systems. The change has already been tested in staging, but the team has not assessed how the prompt change will affect each downstream system that depends on the application's output.\n\nWhat would you do before rolling out the change?",
     "type": "single",
     "options": [
@@ -242,7 +242,7 @@ const QUESTIONS = [
   },
   {
     "id": 16,
-    "section": "Lesson 1",
+    "section": "Prompt & Context Engineering",
     "text": "Prompt changes can alter output formats or nuances. Assessing downstream impact is necessary to ensure dependent systems won't break from the updated outputs.",
     "type": "single",
     "options": [
@@ -258,7 +258,7 @@ const QUESTIONS = [
   },
   {
     "id": 17,
-    "section": "Lesson 1",
+    "section": "Testing & Operations",
     "text": "Your Claude application's error handling currently logs every API error with the same severity level. The team wants to differentiate between errors that should page an on-call engineer and errors that should be logged for later review.\n\nHow would you structure the error handling?",
     "type": "single",
     "options": [
@@ -274,7 +274,7 @@ const QUESTIONS = [
   },
   {
     "id": 18,
-    "section": "Lesson 1",
+    "section": "Testing & Operations",
     "text": "Your team's Claude application has been in production for a year, and the team has decided to formalize its testing strategy. Currently, the team writes ad-hoc tests for individual features but has no overall testing approach.\n\nWhat testing approach would you formalize?",
     "type": "single",
     "options": [
@@ -290,7 +290,7 @@ const QUESTIONS = [
   },
   {
     "id": 19,
-    "section": "Lesson 1",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application uses structured output that is consumed by downstream code. The team wants to handle malformed or unexpected output gracefully so it does not crash downstream systems. The best choice for handling this issue would be to...",
     "type": "single",
     "options": [
@@ -306,7 +306,7 @@ const QUESTIONS = [
   },
   {
     "id": 20,
-    "section": "Lesson 1",
+    "section": "Claude APIs & Models",
     "text": "Your team is preparing a new Claude application for production, and the product team has asked for a cost projection. The team needs to estimate the cost based on expected request volume, average input length, and average output length.\n\nHow would you build the projection?",
     "type": "single",
     "options": [
@@ -322,7 +322,7 @@ const QUESTIONS = [
   },
   {
     "id": 21,
-    "section": "Lesson 2",
+    "section": "Testing & Operations",
     "text": "Your Claude application validates structured output but has been treating validation failures as terminal errors. Each validation failure causes the entire user request to fail. The team wants to handle validation failures more gracefully.\n\nHow would you handle the validation failures?",
     "type": "single",
     "options": [
@@ -338,7 +338,7 @@ const QUESTIONS = [
   },
   {
     "id": 22,
-    "section": "Lesson 2",
+    "section": "Claude APIs & Models",
     "text": "You are choosing a Claude model for a high-volume classification task. Each classification is straightforward, latency requirements are tight, and per-request cost matters at scale.\n\nWhich model would you choose?",
     "type": "single",
     "options": [
@@ -354,7 +354,7 @@ const QUESTIONS = [
   },
   {
     "id": 23,
-    "section": "Lesson 2",
+    "section": "Security & Guardrails",
     "text": "Your Claude agent performs database operations. A recent incident occurred where the agent ran a destructive query that affected production data. The team wants to add deterministic controls to prevent similar incidents.\n\nHow would you prevent similar incidents?",
     "type": "single",
     "options": [
@@ -370,7 +370,7 @@ const QUESTIONS = [
   },
   {
     "id": 24,
-    "section": "Lesson 2",
+    "section": "Claude APIs & Models",
     "text": "You are designing a Claude application that helps medical researchers analyze multi-step clinical case studies. The application must work through differential diagnoses by considering symptom patterns, weighing evidence across competing hypotheses, and showing intermediate reasoning steps before producing a final recommendation. The team is choosing among Claude's available model options. The model option best suited to this use case is...",
     "type": "single",
     "options": [
@@ -386,7 +386,7 @@ const QUESTIONS = [
   },
   {
     "id": 25,
-    "section": "Lesson 2",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are setting up Claude Code for a new project repository. Your team has shared coding standards, preferred libraries, and project-specific context that every developer working on the repository should have available when they use Claude Code.\n\nHow would you set this up?",
     "type": "single",
     "options": [
@@ -402,7 +402,7 @@ const QUESTIONS = [
   },
   {
     "id": 26,
-    "section": "Lesson 2",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application processes 50-page legal contracts and produces summaries with citation references back to the source. The team is debating whether to send each contract whole or split it into smaller pieces. The contracts fit within Claude's context window. Initial testing shows that whole-document processing produces summaries with stronger cross-section reasoning but occasionally drifts on citation accuracy in later sections. Chunked processing produces stronger citation accuracy per chunk but loses cross-section reasoning. The team has not decided which property matters more.\n\nHow would you guide the team's decision?",
     "type": "single",
     "options": [
@@ -418,7 +418,7 @@ const QUESTIONS = [
   },
   {
     "id": 27,
-    "section": "Lesson 2",
+    "section": "Claude APIs & Models",
     "text": "Your Claude application makes high-volume API calls during business hours and very few calls overnight. The team is concerned about staying within rate limits during peak hours and wants to understand how the Claude API enforces those limits.\n\nHow would you proceed?",
     "type": "single",
     "options": [
@@ -434,7 +434,7 @@ const QUESTIONS = [
   },
   {
     "id": 28,
-    "section": "Lesson 2",
+    "section": "Claude APIs & Models",
     "text": "You are building a Claude application that processes 10,000 customer emails overnight to extract structured data. The work is non-interactive, runs once daily, and has a flexible completion window of several hours.\n\nWhich Claude API would you use?",
     "type": "single",
     "options": [
@@ -450,7 +450,7 @@ const QUESTIONS = [
   },
   {
     "id": 29,
-    "section": "Lesson 2",
+    "section": "Claude APIs & Models",
     "text": "Your enterprise has a contract with AWS that requires Claude API calls to flow through Amazon Bedrock rather than the direct Anthropic API. Your team is building a new Claude application and is unfamiliar with this constraint.\n\nHow would you build the application?",
     "type": "single",
     "options": [
@@ -466,7 +466,7 @@ const QUESTIONS = [
   },
   {
     "id": 30,
-    "section": "Lesson 2",
+    "section": "Agent & Workflow Architecture",
     "text": "You are designing an agent that handles a complex claim-processing workflow. Each claim moves through fact extraction, eligibility evaluation, and a decision step. The three subtasks have distinct success criteria, and some claims require iteration between fact extraction and eligibility evaluation before a decision can be reached.\n\nWhich agent pattern would you apply?",
     "type": "single",
     "options": [
@@ -482,7 +482,7 @@ const QUESTIONS = [
   },
   {
     "id": 31,
-    "section": "Lesson 2",
+    "section": "Prompt & Context Engineering",
     "text": "You are explaining to a stakeholder why running the same Claude prompt twice can produce slightly different results. The stakeholder is concerned this means the application is broken.\n\nHow would you address the stakeholder's concern?",
     "type": "single",
     "options": [
@@ -498,7 +498,7 @@ const QUESTIONS = [
   },
   {
     "id": 32,
-    "section": "Lesson 2",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are implementing a custom tool for your Claude agent. The tool needs to interact with an external pricing service that returns product data.\n\nWhich of the following best practices would you apply as you develop this tool?",
     "type": "single",
     "options": [
@@ -514,7 +514,7 @@ const QUESTIONS = [
   },
   {
     "id": 33,
-    "section": "Lesson 2",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application has multi-step workflows where each step's output is needed only briefly before the agent moves on. The cumulative tool output is filling the context window with content that is no longer relevant.\n\nHow would you handle the accumulating tool output?",
     "type": "single",
     "options": [
@@ -530,7 +530,7 @@ const QUESTIONS = [
   },
   {
     "id": 34,
-    "section": "Lesson 2",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are setting up the configuration management approach for a new Claude Code project. Your team will use CLAUDE.md files and settings.json files to control behavior, and you want to make sure changes are tracked and reviewable. The configuration management approach would...",
     "type": "single",
     "options": [
@@ -546,7 +546,7 @@ const QUESTIONS = [
   },
   {
     "id": 35,
-    "section": "Lesson 2",
+    "section": "Security & Guardrails",
     "text": "You are designing a Claude application that processes user-submitted text. Some of that text could include sensitive information such as account numbers or passwords that the application should not send to Claude.\n\nHow would you design the application",
     "type": "single",
     "options": [
@@ -562,7 +562,7 @@ const QUESTIONS = [
   },
   {
     "id": 36,
-    "section": "Lesson 2",
+    "section": "Tools, MCP & Claude Code",
     "text": "Your Claude agent has too many tools, and many of them have overlapping functionality. The agent often picks an inappropriate tool when several could plausibly handle a request.\n\nHow would you address the tool selection problem?",
     "type": "single",
     "options": [
@@ -578,7 +578,7 @@ const QUESTIONS = [
   },
   {
     "id": 37,
-    "section": "Lesson 2",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application requests structured JSON output from the model. Most of the time the JSON is well- formed, but occasionally Claude returns malformed JSON that breaks downstream processing.\n\nHow would you handle the malformed output?",
     "type": "single",
     "options": [
@@ -594,7 +594,7 @@ const QUESTIONS = [
   },
   {
     "id": 38,
-    "section": "Lesson 2",
+    "section": "Prompt & Context Engineering",
     "text": "A Claude application is producing outputs that drift away from the expected JSON format after several conversation turns. The first few turns produce correctly formatted output, but later turns gradually lose structure.\n\nHow would you address the drift?",
     "type": "single",
     "options": [
@@ -610,7 +610,7 @@ const QUESTIONS = [
   },
   {
     "id": 39,
-    "section": "Lesson 2",
+    "section": "Claude APIs & Models",
     "text": "Your Claude application's token costs have grown faster than expected. The team has not been tracking token usage by feature, so the team cannot identify which features are driving cost. The team is debating how to respond.\n\nHow would you respond?",
     "type": "single",
     "options": [
@@ -626,7 +626,7 @@ const QUESTIONS = [
   },
   {
     "id": 40,
-    "section": "Lesson 2",
+    "section": "Claude APIs & Models",
     "text": "You maintain a Claude application that uses Claude Sonnet 4.5 across several production workflows. Anthropic released Claude Sonnet 4.7, which your evaluation suite shows performing 8% better on your highest-volume task. However, this version produces different output formatting on two of your structured- extraction prompts that downstream consumers parse with regex-based code. To roll out the upgrade, you would...",
     "type": "single",
     "options": [
@@ -642,7 +642,7 @@ const QUESTIONS = [
   },
   {
     "id": 41,
-    "section": "Lesson 3",
+    "section": "Agent & Workflow Architecture",
     "text": "You are reviewing an architectural diagram for a Claude-powered travel-booking system. The diagram shows a top-level component that interprets user requests and three subordinate components that handle flights, hotels, and ground transportation. The top-level component is responsible for routing each request, sequencing the subordinate components, and reconciling their outputs into a final itinerary. The diagram also shows that each subordinate component has its own tool list and own short conversation history that is not shared with the others.\n\nWhich architectural pattern does this diagram most closely describe?",
     "type": "single",
     "options": [
@@ -658,7 +658,7 @@ const QUESTIONS = [
   },
   {
     "id": 42,
-    "section": "Lesson 3",
+    "section": "Claude APIs & Models",
     "text": "You are integrating Claude into an application written in Python. The Claude SDK provides a Python client that wraps the underlying REST API.\n\nHow would you integrate the SDK?",
     "type": "single",
     "options": [
@@ -674,7 +674,7 @@ const QUESTIONS = [
   },
   {
     "id": 43,
-    "section": "Lesson 3",
+    "section": "Claude APIs & Models",
     "text": "A new Claude model release includes performance improvements for several reasoning tasks but has changed the format of its responses to system prompts that use multi-section instructions. Your application uses multi- section system prompts heavily. Initial evaluation on the application's actual workload shows the new model performs 8 percent better on reasoning tasks but produces malformed output on roughly 3 percent of requests because of the format change. The team is debating whether to upgrade.\n\nHow would you decide?",
     "type": "single",
     "options": [
@@ -690,7 +690,7 @@ const QUESTIONS = [
   },
   {
     "id": 44,
-    "section": "Lesson 3",
+    "section": "Prompt & Context Engineering",
     "text": "You are starting a new Claude application and have a small set of well-labeled examples that demonstrate the desired output format. You want to use these examples to guide Claude's behavior.\n\nHow would you guide the application's behavior?",
     "type": "single",
     "options": [
@@ -706,7 +706,7 @@ const QUESTIONS = [
   },
   {
     "id": 45,
-    "section": "Lesson 3",
+    "section": "Testing & Operations",
     "text": "Your Claude application is producing inconsistent outputs for similar inputs, even when using the same model and prompt. You want to debug the issue systematically. Your debugging approach would...",
     "type": "single",
     "options": [
@@ -722,7 +722,7 @@ const QUESTIONS = [
   },
   {
     "id": 46,
-    "section": "Lesson 3",
+    "section": "Tools, MCP & Claude Code",
     "text": "Your team uses Claude Code across multiple repositories. You want the team's rules and general coding standards to apply to all repositories, and other rules to apply only to specific repositories. The team is currently duplicating instructions across every repository's CLAUDE.md file.\n\nHow would you address this?",
     "type": "single",
     "options": [
@@ -738,7 +738,7 @@ const QUESTIONS = [
   },
   {
     "id": 47,
-    "section": "Lesson 3",
+    "section": "Claude APIs & Models",
     "text": "The team is debating whether to integrate with the Claude API directly or through a thirdparty abstraction layer that supports multiple LLM providers. The team has identified that all current and projected use cases run on Claude, no internal customer has requested LLM portability, and the team's product roadmap does not mention multi-provider support over the next two years. The third-party abstraction would add roughly 15 percent overhead in code complexity and introduce one additional dependency.\n\nWhich integration approach would you recommend?",
     "type": "single",
     "options": [
@@ -754,7 +754,7 @@ const QUESTIONS = [
   },
   {
     "id": 48,
-    "section": "Lesson 3",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application has been running for several conversation turns, and you notice the model occasionally references information that was discussed many turns ago but is no longer relevant. You suspect context drift is causing the model to weight stale content too heavily.\n\nHow would you address the drift?",
     "type": "single",
     "options": [
@@ -770,7 +770,7 @@ const QUESTIONS = [
   },
   {
     "id": 49,
-    "section": "Lesson 3",
+    "section": "Tools, MCP & Claude Code",
     "text": "Your Claude application uses tool calling to fetch patient data and generate summary reports. The flow occasionally fails because the model returns a tool_use block that references arguments not present in the schema, and your application code does not handle this case gracefully.\n\nHow would you address this?",
     "type": "single",
     "options": [
@@ -786,7 +786,7 @@ const QUESTIONS = [
   },
   {
     "id": 50,
-    "section": "Lesson 3",
+    "section": "Claude APIs & Models",
     "text": "You are deciding between deploying a Claude-powered agent on Anthropic's hosted infrastructure or self- hosting under a \"bring your own cloud\" model in your own AWS account. The agent processes customer data subject to your enterprise's data residency policies, but the team wants to ship quickly and avoid managing infrastructure.\n\nWhich deployment model would you recommend?",
     "type": "single",
     "options": [
@@ -802,7 +802,7 @@ const QUESTIONS = [
   },
   {
     "id": 51,
-    "section": "Lesson 3",
+    "section": "Prompt & Context Engineering",
     "text": "A teammate has asked why your Claude application sometimes produces a response that includes the prompt text repeated back, and other times produces a response with the prompt text rephrased. They suspect a bug in the application's request construction.\n\nHow would you respond?",
     "type": "single",
     "options": [
@@ -818,7 +818,7 @@ const QUESTIONS = [
   },
   {
     "id": 52,
-    "section": "Lesson 3",
+    "section": "Claude APIs & Models",
     "text": "You are building a Claude application that needs to deliver model output to end users as it is generated, instead of waiting for the full response to complete. The Claude API mechanism you would use is...",
     "type": "single",
     "options": [
@@ -834,7 +834,7 @@ const QUESTIONS = [
   },
   {
     "id": 53,
-    "section": "Lesson 3",
+    "section": "Agent & Workflow Architecture",
     "text": "You are designing an agent that processes vendor invoices. The work involves a small number of well- understood steps, but occasionally an invoice arrives in an unexpected format that requires the system to decide between rerouting, requesting clarification, or flagging for human review. The most appropriate architecture for this system is...",
     "type": "single",
     "options": [
@@ -850,7 +850,7 @@ const QUESTIONS = [
   },
   {
     "id": 54,
-    "section": "Lesson 3",
+    "section": "Agent & Workflow Architecture",
     "text": "Your agent is processing tasks that take 30 to 60 minutes to complete. Each task has welldefined intermediate checkpoints, and the team wants the agent to be able to resume from the most recent checkpoint if a process is interrupted.\n\nHow would you implement this resumability?",
     "type": "single",
     "options": [
@@ -866,7 +866,7 @@ const QUESTIONS = [
   },
   {
     "id": 55,
-    "section": "Lesson 3",
+    "section": "Tools, MCP & Claude Code",
     "text": "The team is debating whether to build a new capability as a custom tool or to use an existing built-in tool that nearly covers the use case but lacks one specific feature.\n\nHow would you decide?",
     "type": "single",
     "options": [
@@ -882,7 +882,7 @@ const QUESTIONS = [
   },
   {
     "id": 56,
-    "section": "Lesson 3",
+    "section": "Security & Guardrails",
     "text": "Your Claude application's API keys are stored in a secrets manager. The team is debating whether the same key should be used in development, staging, and production environments.\n\nHow would you handle the keys across environments?",
     "type": "single",
     "options": [
@@ -898,7 +898,7 @@ const QUESTIONS = [
   },
   {
     "id": 57,
-    "section": "Lesson 3",
+    "section": "Claude APIs & Models",
     "text": "The Anthropic API deprecated a request parameter that your Claude application uses in approximately 40 places across the codebase. The deprecation notice gives a six-month window before the parameter is removed and recommends a replacement parameter with slightly different semantics. You would respond to the deprecation by...",
     "type": "single",
     "options": [
@@ -914,7 +914,7 @@ const QUESTIONS = [
   },
   {
     "id": 58,
-    "section": "Lesson 3",
+    "section": "Security & Guardrails",
     "text": "You are setting up a Claude application that requires API keys for several external services.\n\nWhat is the best way to store the keys?",
     "type": "single",
     "options": [
@@ -930,7 +930,7 @@ const QUESTIONS = [
   },
   {
     "id": 59,
-    "section": "Lesson 3",
+    "section": "Claude APIs & Models",
     "text": "You are building a Claude application that needs to maintain a persistent connection to a service that streams real-time updates. The team is unsure what communication pattern to use.\n\nWhich communication pattern would you use?",
     "type": "single",
     "options": [
@@ -946,7 +946,7 @@ const QUESTIONS = [
   },
   {
     "id": 60,
-    "section": "Lesson 3",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are building an agent that needs to call several internal APIs and a database in a structured, repeatable way. Your team has decided to use the Claude Agent SDK rather than build a custom loop. You are setting up the agent's tool definitions and execution loop.\n\nHow would you set up the tools and execution loop?",
     "type": "single",
     "options": [
@@ -962,7 +962,7 @@ const QUESTIONS = [
   },
   {
     "id": 61,
-    "section": "Lesson 4",
+    "section": "Prompt & Context Engineering",
     "text": "Your agent makes 10 to 15 tool calls per task, and you have noticed it sometimes loses track of earlier results by the time it reaches later steps. The agent's context window is large enough to hold all the messages, but the relevant information appears to get buried as the conversation grows.\n\nHow would you address this?",
     "type": "single",
     "options": [
@@ -978,7 +978,7 @@ const QUESTIONS = [
   },
   {
     "id": 62,
-    "section": "Lesson 4",
+    "section": "Claude APIs & Models",
     "text": "A teammate has asked how the Claude SDK handles transient API errors, such as a temporary network issue or a brief rate-limit response. They want to know whether the application code needs to handle every transient error or whether the SDK provides any default behavior.\n\nHow would you describe the SDK's default behavior?",
     "type": "single",
     "options": [
@@ -994,7 +994,7 @@ const QUESTIONS = [
   },
   {
     "id": 63,
-    "section": "Lesson 4",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application's outputs are inconsistent in format. The team's instructions are scattered across the system prompt and user messages, with some instructions stated only once and others repeated.\n\nHow would you fix the inconsistency?",
     "type": "single",
     "options": [
@@ -1010,7 +1010,7 @@ const QUESTIONS = [
   },
   {
     "id": 64,
-    "section": "Lesson 4",
+    "section": "Prompt & Context Engineering",
     "text": "You are setting up a Claude application that will run a mix of multi-turn conversations and one-off requests. You want to use caching techniques to reduce token costs where they apply. A teammate suggests caching the model's output as well, so the application does not have to make duplicate Claude calls when similar queries arrive. You would apply prompt caching to...",
     "type": "single",
     "options": [
@@ -1026,7 +1026,7 @@ const QUESTIONS = [
   },
   {
     "id": 65,
-    "section": "Lesson 4",
+    "section": "Prompt & Context Engineering",
     "text": "You are writing a system prompt for a Claude application that needs to produce output in a specific JSON shape. The downstream system will reject any output that does not match the schema. Your prompt would need to...",
     "type": "single",
     "options": [
@@ -1042,7 +1042,7 @@ const QUESTIONS = [
   },
   {
     "id": 66,
-    "section": "Lesson 4",
+    "section": "Security & Guardrails",
     "text": "A teammate is reviewing the team's threat model for a Claude application and has asked you to identify the categories of AI-specific threats that the model should cover. The teammate has already listed traditional web application threats and wants to know what additional categories apply to a Claude application.\n\nWhich AI-specific threat categories would you add?",
     "type": "single",
     "options": [
@@ -1058,7 +1058,7 @@ const QUESTIONS = [
   },
   {
     "id": 67,
-    "section": "Lesson 4",
+    "section": "Testing & Operations",
     "text": "Your Claude application returns confident-sounding answers, but occasionally those answers contain factual errors that downstream systems treat as ground truth. The team is concerned about the application's confidence-versus-accuracy gap.\n\nHow would you address the gap?",
     "type": "single",
     "options": [
@@ -1074,7 +1074,7 @@ const QUESTIONS = [
   },
   {
     "id": 68,
-    "section": "Lesson 4",
+    "section": "Testing & Operations",
     "text": "You are setting up a CI/CD pipeline for a new Claude application. The pipeline needs to run automated checks on every pull request before code can be merged. The CI/CD checks would include...",
     "type": "single",
     "options": [
@@ -1090,7 +1090,7 @@ const QUESTIONS = [
   },
   {
     "id": 69,
-    "section": "Lesson 4",
+    "section": "Tools, MCP & Claude Code",
     "text": "Your team is choosing how to add a capability to a Claude application. You want to apply the appropriate option, whether built-in tool, custom tool, Skill, or MCP server, based on the use case. You would choose the option that...",
     "type": "single",
     "options": [
@@ -1106,7 +1106,7 @@ const QUESTIONS = [
   },
   {
     "id": 70,
-    "section": "Lesson 4",
+    "section": "Claude APIs & Models",
     "text": "A teammate has asked you to explain why the team's Claude application is billed for output tokens at a different rate than input tokens. They had assumed the rate was the same for both.\n\nHow would you explain the difference?",
     "type": "single",
     "options": [
@@ -1122,7 +1122,7 @@ const QUESTIONS = [
   },
   {
     "id": 71,
-    "section": "Lesson 4",
+    "section": "Testing & Operations",
     "text": "Your Claude application's prompt was written months ago and has not been updated. The team has discovered through evals that the prompt produces good results on common cases but underperforms on a specific category of inputs that has grown in volume.\n\nHow would you respond?",
     "type": "single",
     "options": [
@@ -1138,7 +1138,7 @@ const QUESTIONS = [
   },
   {
     "id": 72,
-    "section": "Lesson 4",
+    "section": "Prompt & Context Engineering",
     "text": "Your Claude application produces good responses for typical inputs but struggles with edge cases. You have several labeled examples of edge-case inputs and the desired response for each. You want to use these examples to improve the model's handling of edge cases.\n\nWhat is the best way to use these examples?",
     "type": "single",
     "options": [
@@ -1154,7 +1154,7 @@ const QUESTIONS = [
   },
   {
     "id": 73,
-    "section": "Lesson 4",
+    "section": "Prompt & Context Engineering",
     "text": "A teammate has asked you to explain the difference between context engineering and prompt engineering. They have heard the terms used interchangeably and are unsure how each applies to a Claude application that processes long-running multi-step tasks.\n\nHow would you describe the distinction?",
     "type": "single",
     "options": [
@@ -1170,7 +1170,7 @@ const QUESTIONS = [
   },
   {
     "id": 74,
-    "section": "Lesson 4",
+    "section": "Testing & Operations",
     "text": "The product team has described a new Claude feature in business terms: \"agents should help our analysts produce client memos faster.\" You need to convert this into actionable technical requirements for the engineering team. Your first step would be to...",
     "type": "single",
     "options": [
@@ -1186,7 +1186,7 @@ const QUESTIONS = [
   },
   {
     "id": 75,
-    "section": "Lesson 4",
+    "section": "Testing & Operations",
     "text": "Your Claude application is deployed to development, staging, and production environments. Each environment uses a different model version, different prompt versions, and different plugin dependencies, but the configuration is currently scattered across environment variables, hardcoded values, and undocumented setup scripts.\n\nHow would you manage the configuration?",
     "type": "single",
     "options": [
@@ -1202,7 +1202,7 @@ const QUESTIONS = [
   },
   {
     "id": 76,
-    "section": "Lesson 4",
+    "section": "Testing & Operations",
     "text": "Your team uses several plugins across multiple Claude applications, and a recent plugin update introduced a regression. The team had not been tracking plugin versions, so the team cannot easily identify which version was previously working.\n\nHow would you address this?",
     "type": "single",
     "options": [
@@ -1218,7 +1218,7 @@ const QUESTIONS = [
   },
   {
     "id": 77,
-    "section": "Lesson 4",
+    "section": "Prompt & Context Engineering",
     "text": "A teammate is debugging a Claude application whose system prompt has grown to several hundred lines and now contains overlapping, contradictory, and obsolete instructions.\n\nHow would you advise the teammate?",
     "type": "single",
     "options": [
@@ -1234,7 +1234,7 @@ const QUESTIONS = [
   },
   {
     "id": 78,
-    "section": "Lesson 4",
+    "section": "Agent & Workflow Architecture",
     "text": "You are designing a Claude application that will process customer support tickets in two stages: a triage stage that classifies tickets and a response stage that drafts replies. The team is debating whether to use a single Claude call that handles both stages or separate Claude calls for each stage.\n\nHow would you structure the application?",
     "type": "single",
     "options": [
@@ -1250,7 +1250,7 @@ const QUESTIONS = [
   },
   {
     "id": 79,
-    "section": "Lesson 4",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are configuring Claude Code for a new project. The team needs to set permissions, default model selections, and environment-specific behavior at the project level so the configuration is consistent across all developers working on the repository. The Claude Code mechanism you would use is...",
     "type": "single",
     "options": [
@@ -1266,7 +1266,7 @@ const QUESTIONS = [
   },
   {
     "id": 80,
-    "section": "Lesson 4",
+    "section": "Testing & Operations",
     "text": "A Claude application is occasionally refusing to answer questions that should be in scope, including questions the application has answered correctly in the past. You want to investigate.\n\nWhat is the first step of your investigation?",
     "type": "single",
     "options": [
@@ -1282,7 +1282,7 @@ const QUESTIONS = [
   },
   {
     "id": 81,
-    "section": "Lesson 5",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are extending a Claude agent with a capability that needs to be reusable across multiple teams in the organization, with each team able to invoke and use it independently.\n\nHow would you build the capability?",
     "type": "single",
     "options": [
@@ -1298,7 +1298,7 @@ const QUESTIONS = [
   },
   {
     "id": 82,
-    "section": "Lesson 5",
+    "section": "Tools, MCP & Claude Code",
     "text": "A teammate has asked you to explain why your Claude agent's tools include detailed descriptions in the tool definition, even when the tool name is already descriptive. The teammate suggests removing the descriptions to simplify the tool definitions.\n\nHow would you respond?",
     "type": "single",
     "options": [
@@ -1314,7 +1314,7 @@ const QUESTIONS = [
   },
   {
     "id": 83,
-    "section": "Lesson 5",
+    "section": "Agent & Workflow Architecture",
     "text": "You are designing an agent that handles a multi-step research task. You want the agent to break the task into smaller pieces, hand each piece to a focused subagent, and consolidate the results. The agent pattern you would apply is...",
     "type": "single",
     "options": [
@@ -1330,7 +1330,7 @@ const QUESTIONS = [
   },
   {
     "id": 84,
-    "section": "Lesson 5",
+    "section": "Security & Guardrails",
     "text": "You are establishing the guardrail strategy for a Claude application. The team wants to ensure guardrail failure does not expose the application to unsafe behavior. The guardrail strategy would...",
     "type": "single",
     "options": [
@@ -1346,7 +1346,7 @@ const QUESTIONS = [
   },
   {
     "id": 85,
-    "section": "Lesson 5",
+    "section": "Testing & Operations",
     "text": "You have just shipped a new Claude-powered application to production. The development phase is complete, and the system is now in active use by internal teams. The next phase of work for this system is...",
     "type": "single",
     "options": [
@@ -1362,7 +1362,7 @@ const QUESTIONS = [
   },
   {
     "id": 86,
-    "section": "Lesson 5",
+    "section": "Testing & Operations",
     "text": "A Claude application that worked well in testing is now occasionally returning outputs that mention information not present in the input. The development team initially assumed the model was hallucinating, so they asked you to troubleshoot.\n\nWhat would you do first?",
     "type": "single",
     "options": [
@@ -1378,7 +1378,7 @@ const QUESTIONS = [
   },
   {
     "id": 87,
-    "section": "Lesson 5",
+    "section": "Agent & Workflow Architecture",
     "text": "A team has deployed a multi-agent system in which a primary agent decomposes user requests and delegates subtasks to three specialized subagents: one for data retrieval, one for analysis, and one for report generation. In production, the team observes that subagents are making redundant tool calls, occasionally exceeding token budgets, and sometimes producing outputs that contradict each other - all of which the primary agent passes along without catching.\n\nWhat is the most appropriate way to address these failures?",
     "type": "single",
     "options": [
@@ -1394,7 +1394,7 @@ const QUESTIONS = [
   },
   {
     "id": 88,
-    "section": "Lesson 5",
+    "section": "Claude APIs & Models",
     "text": "Your team is integrating Claude into an existing REST API service. The service handles concurrent requests, and you are deciding how to structure the Claude API calls within the existing async codebase.\n\nHow would you structure the Claude calls?",
     "type": "single",
     "options": [
@@ -1410,7 +1410,7 @@ const QUESTIONS = [
   },
   {
     "id": 89,
-    "section": "Lesson 5",
+    "section": "Claude APIs & Models",
     "text": "You are deciding between Claude models for a task. The team has identified three relevant tradeoff dimensions: quality, latency, and cost. The right model is the one that...",
     "type": "single",
     "options": [
@@ -1426,7 +1426,7 @@ const QUESTIONS = [
   },
   {
     "id": 90,
-    "section": "Lesson 5",
+    "section": "Claude APIs & Models",
     "text": "The product team has asked you to choose a Claude model for a new feature. The team has provided functional requirements but has not specified performance, cost, or quality targets. The team's product manager says, \"Use whatever model gives us the best results.\" How would you respond?",
     "type": "single",
     "options": [
@@ -1442,7 +1442,7 @@ const QUESTIONS = [
   },
   {
     "id": 91,
-    "section": "Lesson 5",
+    "section": "Tools, MCP & Claude Code",
     "text": "A teammate has asked how to extend Claude Code with a custom Skill that the team can invoke during sessions. The Skill consists of a set of instructions and a few support scripts the team wants Claude to be able to call when the Skill is loaded.\n\nWhere is the right place to define the Skill?",
     "type": "single",
     "options": [
@@ -1458,7 +1458,7 @@ const QUESTIONS = [
   },
   {
     "id": 92,
-    "section": "Lesson 5",
+    "section": "Testing & Operations",
     "text": "Your team is debating how to manage the prompts used in your Claude application. Some prompts are checked into the code repository, some live in a separate configuration file, and some are constructed inline at runtime. The result is inconsistent, and a recent prompt change went out without code review.\n\nWhat steps would you take?",
     "type": "single",
     "options": [
@@ -1474,7 +1474,7 @@ const QUESTIONS = [
   },
   {
     "id": 93,
-    "section": "Lesson 5",
+    "section": "Tools, MCP & Claude Code",
     "text": "You are choosing between using STDIO-based communication and HTTP-based communication for an MCP server. The server will be invoked by a Claude Code session running locally.\n\nWhich communication pattern would you use?",
     "type": "single",
     "options": [
@@ -1490,7 +1490,7 @@ const QUESTIONS = [
   },
   {
     "id": 94,
-    "section": "Lesson 5",
+    "section": "Tools, MCP & Claude Code",
     "text": "Your team's Claude agent has accumulated several customizations that bypass the SDK's defaults, including custom history management, retry logic, and error handling. A new team member has proposed reverting all the customizations to maintain the codebase more easily. The tech lead disagrees and says each customization was added for a reason.\n\nHow would you advise the team?",
     "type": "single",
     "options": [
@@ -1506,7 +1506,7 @@ const QUESTIONS = [
   },
   {
     "id": 95,
-    "section": "Lesson 5",
+    "section": "Security & Guardrails",
     "text": "Your Claude application's content policy specifies categories of content it should not produce under any circumstance. The application currently has no mechanism to enforce this policy, and content matching these categories is appearing in the application's output.\n\nHow would you enforce the content policy?",
     "type": "single",
     "options": [

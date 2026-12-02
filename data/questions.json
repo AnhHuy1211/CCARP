@@ -1,6 +1,6 @@
 [
   {
-    "topic": "Lesson 1",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "Your Claude agent has access to a tool that retrieves customer records. A teammate has noticed that the agent occasionally calls the tool with arguments the schema does not declare, and the tool's downstream service returns an error each time. The teammate proposes loosening the schema so the tool accepts whatever arguments the model produces.\n\nHow would you respond?",
     "hint": "Strict schemas combined with pre-dispatch validation and structured error handling allow the agent to self-correct without causing downstream service failures.",
@@ -17,7 +17,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "A new agent your team built handles customer support tickets, but it routinely gets confused when a single ticket spans billing, shipping, and product issues. The agent often loses track of which sub-issue it has already addressed and revisits the same one. The team is considering architectural changes.\n\nWhat architectural change would you recommend?",
     "hint": "The orchestrator pattern with dedicated subagents isolates context per domain, preventing the agent from losing track of multi-domain issues in a single context window.",
@@ -34,7 +34,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application is hitting context window limits when processing long customer service transcripts. A junior developer suggests increasing the temperature parameter to fix the issue.\n\nHow would you respond?",
     "hint": "Temperature controls sampling randomness, not context size. Context window limits must be addressed by reducing the input size via summarization or chunking.\nTemperature  la một thuật ngữ dùng để chỉ độ nhiễu (randomness) hoặc tính sáng tạo của mô hình khi tạo văn bản:\n• Temperature thấp (gần 0): Mô hình sẽ trở nên rất \"nghiêm túc\", máy móc và an toàn. Nó luôn chọn những từ có xác suất cao nhất, giống như một lập trình viên chỉ làm theo một lối mòn duy nhất. Thích hợp cho việc code, giải toán, hoặc trích xuất dữ liệu.\n• Temperature cao (gần 1 hoặc hơn): Mô hình sẽ trở nên \"bay bổng\", sáng tạo và ngẫu nhiên hơn. Nó sẵn sàng thử nghiệm các từ ngữ ít phổ biến hơn để tạo ra câu trả lời bất ngờ. Thích hợp cho việc viết văn thơ, lên ý tưởng (brainstorming).",
@@ -51,7 +51,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are running Claude Code as part of an automated continuous integration pipeline. The pipeline needs Claude Code to execute a set of well-defined tasks without prompting for confirmation, and the output needs to be captured for downstream processing.\n\nHow would you configure the pipeline?",
     "hint": "For automated CI/CD pipelines, tools must run without human intervention. Headless mode with predefined permissions ensures tasks execute without interactive confirmation prompts.",
@@ -68,7 +68,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your application uses the Messages API to handle multi-turn conversations. Each new turn resends the entire conversation history, and your token costs are growing as conversations get longer. You suspect there is a more efficient approach.\n\nHow would you address this?",
     "hint": "Prompt caching is specifically designed to reuse static parts of the prompt (like conversation history) across turns, significantly reducing token costs and latency.",
@@ -85,7 +85,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "You are designing a Claude application that will require structured JSON output for downstream processing. The output schema is well-defined, and downstream systems will reject malformed JSON.Your application design would ...",
     "hint": "Defining a clear schema, prompting for it, and validating the output before downstream processing is the standard best practice for robust structured data extraction.",
@@ -102,7 +102,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "The Claude application your team built has grown over six months, and the prompt-handling code has accumulated duplication and tangled control flow. The functionality is working, but new features are getting harder to add.\n\nHow would you address this?",
     "hint": "Accumulated technical debt and tangled control flow should be addressed through dedicated refactoring to separate concerns before adding new features.",
@@ -119,7 +119,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "You are designing a multi-step Claude workflow where some steps must reason without seeing the full prior conversation history. The team wants to keep specific context isolated to specific steps. The context engineering technique you would use is...",
     "hint": "Context isolation via subagents or multi-step workflows ensures each reasoning step only accesses relevant information, avoiding confusion from unrelated history.",
@@ -136,7 +136,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are building an MCP server that exposes several internal data sources as MCP resources. The server needs to be deployed so multiple Claude applications can integrate with it.\n\nHow would you approach the build and deployment?",
     "hint": "An MCP (Model Context Protocol) server is designed to be authored centrally with defined resources and tools, then deployed so multiple applications can securely integrate with it.",
@@ -153,7 +153,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "Your Claude agent's hooks are currently triggered for every action, which slows down the agent significantly even when actions pose no risk. The team wants to scope hooks more carefully.\n\nHow would you scope the hooks?",
     "hint": "Scoping hooks to high-risk actions (like destructive operations) provides the necessary safety guardrails without adding unnecessary latency to low-risk operations.",
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "A teammate has submitted a pull request that adds a Claude-powered feature to your service. The code works, but the prompt and model selection are hard-coded inline, error handling is missing, and there are no tests for the integration.\n\nWhat would you request during code review?",
     "hint": "Hardcoding configurations and lacking error handling are poor practices. Configurations should be externalized, and integrations require tests and error handling for API failures.",
@@ -187,7 +187,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "Your Claude application receives untrusted input from external sources. The team is establishing how the application should treat this untrusted input. Untrusted input would be...",
     "hint": "Untrusted external input must always be validated and sanitized before inclusion in prompts to prevent prompt injection and security vulnerabilities.",
@@ -204,7 +204,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "A teammate has asked you to explain when a Skill would be the right choice over an MCP server. The teammate is unsure how the two differ in practice when both can be reused across teams.\n\nHow would you explain the distinction?",
     "hint": "Skills are packaged units of prompts and scripts loaded by the model, whereas MCP servers use standard client interfaces to expose resources and tools.",
@@ -221,7 +221,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application runs long agentic workflows where the agent makes many tool calls, and the conversation history grows quickly. After about 20 tool calls, you notice the agent's responses become less focused and sometimes ignore earlier task constraints.\n\nHow would you address this?",
     "hint": "Tool output pruning or compaction reduces the token volume of older, irrelevant steps while keeping the active task state visible, preventing the agent from losing focus.",
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your team is preparing to roll out a configuration change that updates several prompt versions across a Claude application used by multiple downstream systems. The change has already been tested in staging, but the team has not assessed how the prompt change will affect each downstream system that depends on the application's output.\n\nWhat would you do before rolling out the change?",
     "hint": "Prompt changes can alter output formats or nuances. Assessing downstream impact is necessary to ensure dependent systems won't break from the updated outputs.",
@@ -255,7 +255,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Prompt changes can alter output formats or nuances. Assessing downstream impact is necessary to ensure dependent systems won't break from the updated outputs.",
     "hint": "Explicit session expiration and reset triggers ensure that stale or irrelevant context from previous interactions does not negatively influence new conversations.\n• Quản lý ngữ cảnh phiên (Session Lifecycle): Khi thay đổi prompt hoặc cập nhật hệ thống, dữ liệu cũ (stale context) từ các phiên làm việc trước đó có thể làm nhiễu hoặc phá vỡ cấu trúc đầu ra dự kiến của hệ thống hạ tầng (downstream).\n• Giải pháp toàn diện: Để đảm bảo tính nhất quán và ngăn chặn rò rỉ ngữ cảnh, ứng dụng cần một cơ chế quản lý vòng đời chặt chẽ bao gồm cả 3 yếu tố: quy tắc hết hạn phiên rõ ràng (expiration rules), các điều kiện kích hoạt xóa trạng thái (reset triggers) dựa trên sự kiện, và quy trình khởi tạo phiên mới hoàn toàn sạch sẽ.",
@@ -272,7 +272,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your Claude application's error handling currently logs every API error with the same severity level. The team wants to differentiate between errors that should page an on-call engineer and errors that should be logged for later review.\n\nHow would you structure the error handling?",
     "hint": "Categorizing errors by severity allows critical, actionable issues to page engineers while non-critical transient errors are logged, preventing alert fatigue.",
@@ -289,7 +289,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your team's Claude application has been in production for a year, and the team has decided to formalize its testing strategy. Currently, the team writes ad-hoc tests for individual features but has no overall testing approach.\n\nWhat testing approach would you formalize?",
     "hint": "A formal testing strategy for LLM apps should include unit tests for functions, integration tests for API interactions, and end-to-end tests for core user flows.",
@@ -306,7 +306,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application uses structured output that is consumed by downstream code. The team wants to handle malformed or unexpected output gracefully so it does not crash downstream systems. The best choice for handling this issue would be to...",
     "hint": "Defensive parsing allows the application to handle unexpected LLM output gracefully (e.g., missing fields or type mismatches) without crashing downstream systems.",
@@ -323,7 +323,7 @@
     ]
   },
   {
-    "topic": "Lesson 1",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "Your team is preparing a new Claude application for production, and the product team has asked for a cost projection. The team needs to estimate the cost based on expected request volume, average input length, and average output length.\n\nHow would you build the projection?",
     "hint": "An accurate LLM cost model must account for request volume, average input and output tokens, the specific model's pricing, and the impact of prompt caching.\n• Các yếu tố cấu thành chi phí: Mô hình giá của Anthropic (Claude API) tính phí riêng biệt dựa trên số lượng Input Tokens (đầu vào) và Output Tokens (đầu ra), kết hợp với số lượng yêu cầu (request volume). Do đó, một bảng dự toán chi phí chính xác bắt buộc phải bao gồm đầy đủ các biến số này.\n• Tối ưu hóa chi phí với Caching: Claude hỗ trợ tính năng Prompt Caching giúp giảm tới 90% chi phí cho các token đầu vào được lặp lại (như system prompt dài hoặc tài liệu ngữ cảnh cố định). Việc đưa lợi ích từ bộ nhớ đệm (caching benefits) vào mô hình dự toán sẽ giúp doanh nghiệp có được con số sát với thực tế nhất.",
@@ -340,7 +340,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your Claude application validates structured output but has been treating validation failures as terminal errors. Each validation failure causes the entire user request to fail. The team wants to handle validation failures more gracefully.\n\nHow would you handle the validation failures?",
     "hint": "Validation failures should be treated as recoverable errors, allowing the application to trigger a retry or fallback mechanism (like asking the LLM to fix the format).\nPhương pháp gửi lại thông báo lỗi cấu trúc cho Claude để mô hình tự sửa (LLM-based repair) là một mẫu thiết kế rất phổ biến.",
@@ -357,7 +357,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are choosing a Claude model for a high-volume classification task. Each classification is straightforward, latency requirements are tight, and per-request cost matters at scale.\n\nWhich model would you choose?",
     "hint": "For straightforward, high-volume tasks with tight latency requirements, smaller models (like Haiku) are optimal because they prioritize speed and lower costs.",
@@ -374,7 +374,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "Your Claude agent performs database operations. A recent incident occurred where the agent ran a destructive query that affected production data. The team wants to add deterministic controls to prevent similar incidents.\n\nHow would you prevent similar incidents?",
     "hint": "Deterministic hooks that intercept and block or require approval for destructive queries provide guaranteed safety that prompt instructions cannot strictly enforce.\n• Nguyên tắc \"Human-in-the-loop\" và Kiểm soát tất định (Deterministic Controls): Khi một AI Agent có khả năng thực thi các tác vụ gây ảnh hưởng lớn đến hệ thống (như ghi/xóa cơ sở dữ liệu sản xuất), ta không bao giờ được tin cậy hoàn toàn vào Prompt hay khả năng tự nhận thức của mô hình (vì LLM luôn có xác suất xảy ra lỗi hoặc hiểu sai ngữ cảnh).\n• Giải pháp an toàn: Cách duy nhất để ngăn chặn triệt để là sử dụng mã lập trình truyền thống (deterministic code) đóng vai trò như một lớp trung gian (interceptor/hook). Lớp này sẽ chặn mọi câu lệnh database từ Agent, tự động phân tích cú pháp để chặn đứng các lệnh phá hủy dữ liệu (như DROP, DELETE diện rộng), hoặc bắt buộc phải gửi yêu cầu phê duyệt (human approval) đến quản trị viên trước khi thực thi thực tế.\nĐây là một câu hỏi thuộc mảng Bảo mật và Quản trị Agent (Agentic Security)",
@@ -391,7 +391,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are designing a Claude application that helps medical researchers analyze multi-step clinical case studies. The application must work through differential diagnoses by considering symptom patterns, weighing evidence across competing hypotheses, and showing intermediate reasoning steps before producing a final recommendation. The team is choosing among Claude's available model options. The model option best suited to this use case is...",
     "hint": "Extended thinking allows the model to output its intermediate reasoning steps, which is crucial for complex tasks like differential diagnoses before reaching a conclusion.",
@@ -408,7 +408,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are setting up Claude Code for a new project repository. Your team has shared coding standards, preferred libraries, and project-specific context that every developer working on the repository should have available when they use Claude Code.\n\nHow would you set this up?",
     "hint": "Initializing configuration in a CLAUDE.md file at the repository root ensures all developers share the same coding standards and project context seamlessly.",
@@ -425,7 +425,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application processes 50-page legal contracts and produces summaries with citation references back to the source. The team is debating whether to send each contract whole or split it into smaller pieces. The contracts fit within Claude's context window. Initial testing shows that whole-document processing produces summaries with stronger cross-section reasoning but occasionally drifts on citation accuracy in later sections. Chunked processing produces stronger citation accuracy per chunk but loses cross-section reasoning. The team has not decided which property matters more.\n\nHow would you guide the team's decision?",
     "hint": "The decision should be driven by the actual use case and business requirements (whether cross-section reasoning or citation accuracy is more important), then validated.\nTrong thiết kế hệ thống AI, khi gặp phải sự đánh đổi (trade-off) bất khả kháng giữa hai thuộc tính chất lượng (ở đây là khả năng suy luận liên chéo văn bản vs độ chính xác của trích dẫn nguồn), bước đầu tiên và quan trọng nhất luôn là xác định thuộc tính nào mang lại giá trị cốt lõi hơn cho bài toán thực tế của người dùng cuối.",
@@ -442,7 +442,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "Your Claude application makes high-volume API calls during business hours and very few calls overnight. The team is concerned about staying within rate limits during peak hours and wants to understand how the Claude API enforces those limits.\n\nHow would you proceed?",
     "hint": "Standard API rate limit management involves tracking the limits, designing traffic to stay within them, and using exponential backoff when limits are hit.\n1. Xác định giới hạn (Identify): Tra cứu phân hạng tài khoản (Tier) trên hệ thống Anthropic để biết chính xác giới hạn RPM/TPM được áp dụng.\n2. Thiết kế ứng dụng (Design): Cài đặt các cơ chế điều tiết như Rate Limiter hoặc Token Bucket ở phía client nhằm chủ động kiểm soát lưu lượng không vượt ngưỡng trong khung giờ cao điểm.\n3. Xử lý lỗi thông minh (Exponential Backoff): Khi hệ thống trả về mã lỗi 429 (Rate Limit Exceeded), ứng dụng cần áp dụng thuật toán lũy tiến thời gian chờ (exponential backoff) trước khi tự động thử lại (retry) để tránh làm nghẽn thêm hệ thống",
@@ -459,7 +459,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are building a Claude application that processes 10,000 customer emails overnight to extract structured data. The work is non-interactive, runs once daily, and has a flexible completion window of several hours.\n\nWhich Claude API would you use?",
     "hint": "The Batch API provides lower costs and higher rate limits, making it the ideal choice for large, non-interactive workloads with flexible completion times.",
@@ -476,7 +476,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "Your enterprise has a contract with AWS that requires Claude API calls to flow through Amazon Bedrock rather than the direct Anthropic API. Your team is building a new Claude application and is unfamiliar with this constraint.\n\nHow would you build the application?",
     "hint": "Routing calls through the required Bedrock infrastructure ensures compliance with enterprise contracts while keeping the core application logic provider-agnostic.",
@@ -493,7 +493,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "You are designing an agent that handles a complex claim-processing workflow. Each claim moves through fact extraction, eligibility evaluation, and a decision step. The three subtasks have distinct success criteria, and some claims require iteration between fact extraction and eligibility evaluation before a decision can be reached.\n\nWhich agent pattern would you apply?",
     "hint": "A graph-based pattern allows for complex routing, separate evaluation criteria per step, and iterative cycles (like looping between extraction and eligibility).\nBản chất của Graph-based Pattern: Mẫu thiết kế Agent dựa trên cấu trúc đồ thị (như State Graph) cực kỳ phù hợp cho các quy trình làm việc phức tạp có tính chất vòng lặp (iteration) và rẽ nhánh không tuyến tính (non-linear).",
@@ -510,7 +510,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "You are explaining to a stakeholder why running the same Claude prompt twice can produce slightly different results. The stakeholder is concerned this means the application is broken.\n\nHow would you address the stakeholder's concern?",
     "hint": "LLMs are inherently non-deterministic due to token sampling. It is important to explain this natural variance and how the system mitigates it.",
@@ -527,7 +527,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are implementing a custom tool for your Claude agent. The tool needs to interact with an external pricing service that returns product data.\n\nWhich of the following best practices would you apply as you develop this tool?",
     "hint": "Custom tools require clear schemas, precise descriptions for the model to know when to use them, and robust error handling for external service failures.",
@@ -544,7 +544,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application has multi-step workflows where each step's output is needed only briefly before the agent moves on. The cumulative tool output is filling the context window with content that is no longer relevant.\n\nHow would you handle the accumulating tool output?",
     "hint": "Pruning removes obsolete tool outputs from the context window, preventing it from overflowing and keeping the agent focused on the current task.",
@@ -561,7 +561,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are setting up the configuration management approach for a new Claude Code project. Your team will use CLAUDE.md files and settings.json files to control behavior, and you want to make sure changes are tracked and reviewable. The configuration management approach would...",
     "hint": "Configuration files represent application state and rules. They should be version-controlled alongside the source code and undergo standard code review.\nQuy trình chuẩn cho cả nhóm: Để đảm bảo toàn bộ thành viên trong nhóm phát triển đều nhận được cùng một cấu hình cơ sở (baseline) đồng nhất, các tệp này cần được lưu trữ và theo dõi phiên bản bằng Git ngay bên trong kho lưu trữ mã nguồn của dự án (alongside the project's source code). Bất kỳ thay đổi nào đối với cấu hình AI cũng cần phải đi qua quy trình kiểm duyệt chuẩn như Pull Request (PR) giống như mã nguồn thông thường để đảm bảo tính an toàn và minh bạch",
@@ -578,7 +578,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "You are designing a Claude application that processes user-submitted text. Some of that text could include sensitive information such as account numbers or passwords that the application should not send to Claude.\n\nHow would you design the application",
     "hint": "Filtering or redacting sensitive data at the application boundary is a necessary security control to guarantee that PII or secrets never reach external APIs.",
@@ -595,7 +595,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "Your Claude agent has too many tools, and many of them have overlapping functionality. The agent often picks an inappropriate tool when several could plausibly handle a request.\n\nHow would you address the tool selection problem?",
     "hint": "Consolidating overlapping tools and writing distinct, clear descriptions helps the model accurately select the correct tool without ambiguity.",
@@ -612,7 +612,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application requests structured JSON output from the model. Most of the time the JSON is well- formed, but occasionally Claude returns malformed JSON that breaks downstream processing.\n\nHow would you handle the malformed output?",
     "hint": "Output validation catches malformed JSON, and treating it as a recognized error path allows the application to gracefully retry or fall back instead of crashing.",
@@ -629,7 +629,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "A Claude application is producing outputs that drift away from the expected JSON format after several conversation turns. The first few turns produce correctly formatted output, but later turns gradually lose structure.\n\nHow would you address the drift?",
     "hint": "Format drift is a known LLM failure mode over long contexts. It should be explicitly identified and addressed via context management or strict output validation.",
@@ -646,7 +646,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "Your Claude application's token costs have grown faster than expected. The team has not been tracking token usage by feature, so the team cannot identify which features are driving cost. The team is debating how to respond.\n\nHow would you respond?",
     "hint": "Without granular tracking, cost drivers are invisible. Adding feature-level token tracking is the required first step to understand and manage costs effectively.",
@@ -663,7 +663,7 @@
     ]
   },
   {
-    "topic": "Lesson 2",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You maintain a Claude application that uses Claude Sonnet 4.5 across several production workflows. Anthropic released Claude Sonnet 4.7, which your evaluation suite shows performing 8% better on your highest-volume task. However, this version produces different output formatting on two of your structured- extraction prompts that downstream consumers parse with regex-based code. To roll out the upgrade, you would...",
     "hint": "Adjusting prompts, re-evaluating the output against the downstream schema, and using feature flags ensures a safe transition to a new model version.",
@@ -680,7 +680,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "You are reviewing an architectural diagram for a Claude-powered travel-booking system. The diagram shows a top-level component that interprets user requests and three subordinate components that handle flights, hotels, and ground transportation. The top-level component is responsible for routing each request, sequencing the subordinate components, and reconciling their outputs into a final itinerary. The diagram also shows that each subordinate component has its own tool list and own short conversation history that is not shared with the others.\n\nWhich architectural pattern does this diagram most closely describe?",
     "hint": "The manager/supervisor pattern with isolated context coordinates specialized subagents that each maintain their own independent history and tools.",
@@ -697,7 +697,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are integrating Claude into an application written in Python. The Claude SDK provides a Python client that wraps the underlying REST API.\n\nHow would you integrate the SDK?",
     "hint": "Using the official SDK is a best practice as it abstracts away complex boilerplate like authentication, retries, and response parsing",
@@ -714,7 +714,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "A new Claude model release includes performance improvements for several reasoning tasks but has changed the format of its responses to system prompts that use multi-section instructions. Your application uses multi- section system prompts heavily. Initial evaluation on the application's actual workload shows the new model performs 8 percent better on reasoning tasks but produces malformed output on roughly 3 percent of requests because of the format change. The team is debating whether to upgrade.\n\nHow would you decide?",
     "hint": "Adapting the prompt to align with the new model's formatting allows the application to benefit from reasoning improvements without breaking downstream parsers.",
@@ -731,7 +731,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "You are starting a new Claude application and have a small set of well-labeled examples that demonstrate the desired output format. You want to use these examples to guide Claude's behavior.\n\nHow would you guide the application's behavior?",
     "hint": "Multi-shot (few-shot) prompting involves providing labeled examples in the prompt, which is the most effective way to guide an LLM to a specific output format.\nHiệu quả của Multi-shot (Few-shot) Prompting: Anthropic khẳng định việc đưa các ví dụ mẫu trực tiếp vào prompt là một trong những cách đáng tin cậy nhất để định hình cấu trúc, định dạng và tông giọng đầu ra của Claude. Chỉ cần từ 2 đến 4 ví dụ thực tế được bao bọc rõ ràng trong các thẻ XML (như <example>...</example>), mô hình sẽ nhanh chóng nắm bắt và áp dụng chính xác cho các yêu cầu tiếp",
@@ -748,7 +748,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your Claude application is producing inconsistent outputs for similar inputs, even when using the same model and prompt. You want to debug the issue systematically. Your debugging approach would...",
     "hint": "Systematic debugging requires full traces of inputs, prompts, outputs, and parameters to identify exactly what conditions lead to inconsistent behavior.",
@@ -765,7 +765,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "Your team uses Claude Code across multiple repositories. You want the team's rules and general coding standards to apply to all repositories, and other rules to apply only to specific repositories. The team is currently duplicating instructions across every repository's CLAUDE.md file.\n\nHow would you address this?",
     "hint": "A hierarchical CLAUDE.md setup applies global rules organization-wide while allowing specific repositories to define their own local context and rules.",
@@ -782,7 +782,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "The team is debating whether to integrate with the Claude API directly or through a thirdparty abstraction layer that supports multiple LLM providers. The team has identified that all current and projected use cases run on Claude, no internal customer has requested LLM portability, and the team's product roadmap does not mention multi-provider support over the next two years. The third-party abstraction would add roughly 15 percent overhead in code complexity and introduce one additional dependency.\n\nWhich integration approach would you recommend?",
     "hint": "If there is no business need for multi-provider support, direct SDK integration avoids the unnecessary maintenance overhead and complexity of a custom abstraction layer.",
@@ -799,7 +799,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application has been running for several conversation turns, and you notice the model occasionally references information that was discussed many turns ago but is no longer relevant. You suspect context drift is causing the model to weight stale content too heavily.\n\nHow would you address the drift?",
     "hint": "Context compaction summarizes older turns, retaining the necessary gist while preventing stale details from dominating the model's attention.",
@@ -816,7 +816,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "Your Claude application uses tool calling to fetch patient data and generate summary reports. The flow occasionally fails because the model returns a tool_use block that references arguments not present in the schema, and your application code does not handle this case gracefully.\n\nHow would you address this?",
     "hint": "Pre-dispatch validation catches hallucinated tool arguments early, allowing the application to handle the error gracefully or trigger a retry.",
@@ -833,7 +833,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are deciding between deploying a Claude-powered agent on Anthropic's hosted infrastructure or self- hosting under a \"bring your own cloud\" model in your own AWS account. The agent processes customer data subject to your enterprise's data residency policies, but the team wants to ship quickly and avoid managing infrastructure.\n\nWhich deployment model would you recommend?",
     "hint": "Self-hosting (BYOC) is the only option that strictly satisfies enterprise data residency policies, while working with infrastructure teams mitigates operational overhead.",
@@ -850,7 +850,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "A teammate has asked why your Claude application sometimes produces a response that includes the prompt text repeated back, and other times produces a response with the prompt text rephrased. They suspect a bug in the application's request construction.\n\nHow would you respond?",
     "hint": "LLMs generate output token by token; slight variations in how prompt text is rephrased or repeated are inherent to non-deterministic sampling, not a request construction bug.",
@@ -867,7 +867,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are building a Claude application that needs to deliver model output to end users as it is generated, instead of waiting for the full response to complete. The Claude API mechanism you would use is...",
     "hint": "Streaming responses deliver tokens incrementally as the model generates them, allowing end users to see the output progressively instead of waiting for the full completion.",
@@ -884,7 +884,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "You are designing an agent that processes vendor invoices. The work involves a small number of well- understood steps, but occasionally an invoice arrives in an unexpected format that requires the system to decide between rerouting, requesting clarification, or flagging for human review. The most appropriate architecture for this system is...",
     "hint": "A workflow for the standard path with an agent invoked at decision points handles well-understood steps efficiently while retaining flexibility for unexpected formats.",
@@ -901,7 +901,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "Your agent is processing tasks that take 30 to 60 minutes to complete. Each task has welldefined intermediate checkpoints, and the team wants the agent to be able to resume from the most recent checkpoint if a process is interrupted.\n\nHow would you implement this resumability?",
     "hint": "Applying a checkpointing pattern persists intermediate state, allowing the system to reload and resume interrupted tasks without starting over.",
@@ -918,7 +918,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "The team is debating whether to build a new capability as a custom tool or to use an existing built-in tool that nearly covers the use case but lacks one specific feature.\n\nHow would you decide?",
     "hint": "Evaluating whether to extend a built-in tool or build a custom one ensures the development and maintenance effort matches the complexity of the missing feature.",
@@ -935,7 +935,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "Your Claude application's API keys are stored in a secrets manager. The team is debating whether the same key should be used in development, staging, and production environments.\n\nHow would you handle the keys across environments?",
     "hint": "Using distinct API keys for each environment ensures that a compromise in a lower environment (like development) does not expose production data or services.",
@@ -952,7 +952,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "The Anthropic API deprecated a request parameter that your Claude application uses in approximately 40 places across the codebase. The deprecation notice gives a six-month window before the parameter is removed and recommends a replacement parameter with slightly different semantics. You would respond to the deprecation by...",
     "hint": "Adding regression tests and migrating in batches allows the team to safely validate the semantic differences of the replacement parameter without risking widespread breakage.",
@@ -969,7 +969,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "You are setting up a Claude application that requires API keys for several external services.\n\nWhat is the best way to store the keys?",
     "hint": "Storing API keys in a secure secrets manager or environment variables prevents sensitive credentials from being exposed in source code repositories.",
@@ -986,7 +986,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are building a Claude application that needs to maintain a persistent connection to a service that streams real-time updates. The team is unsure what communication pattern to use.\n\nWhich communication pattern would you use?",
     "hint": "WebSockets are designed specifically for persistent, bidirectional, and real-time communication between a client and a streaming service.",
@@ -1003,7 +1003,7 @@
     ]
   },
   {
-    "topic": "Lesson 3",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are building an agent that needs to call several internal APIs and a database in a structured, repeatable way. Your team has decided to use the Claude Agent SDK rather than build a custom loop. You are setting up the agent's tool definitions and execution loop.\n\nHow would you set up the tools and execution loop?",
     "hint": "Using the SDK's built-in tool interface allows the SDK to natively handle the execution loop, tool dispatching, and conversation history management.",
@@ -1020,7 +1020,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your agent makes 10 to 15 tool calls per task, and you have noticed it sometimes loses track of earlier results by the time it reaches later steps. The agent's context window is large enough to hold all the messages, but the relevant information appears to get buried as the conversation grows.\n\nHow would you address this?",
     "hint": "Context-management patterns, such as summarizing or pruning older tool outputs, preserve the active task state and prevent relevant information from getting buried",
@@ -1037,7 +1037,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "A teammate has asked how the Claude SDK handles transient API errors, such as a temporary network issue or a brief rate-limit response. They want to know whether the application code needs to handle every transient error or whether the SDK provides any default behavior.\n\nHow would you describe the SDK's default behavior?",
     "hint": "The Claude SDK provides configurable default retry behavior for transient errors like network issues and rate limits, saving developers from writing custom retry logic from scratch.",
@@ -1054,7 +1054,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application's outputs are inconsistent in format. The team's instructions are scattered across the system prompt and user messages, with some instructions stated only once and others repeated.\n\nHow would you fix the inconsistency?",
     "hint": "Consolidating all behavioral and formatting instructions into the system prompt ensures consistent model behavior and separates instructions from dynamic user inputs.",
@@ -1071,7 +1071,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "You are setting up a Claude application that will run a mix of multi-turn conversations and one-off requests. You want to use caching techniques to reduce token costs where they apply. A teammate suggests caching the model's output as well, so the application does not have to make duplicate Claude calls when similar queries arrive. You would apply prompt caching to...",
     "hint": "Prompt caching is most effective for static, repeated portions of a prompt, such as system prompts and shared context, reducing costs across multiple requests.",
@@ -1088,7 +1088,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "You are writing a system prompt for a Claude application that needs to produce output in a specific JSON shape. The downstream system will reject any output that does not match the schema. Your prompt would need to...",
     "hint": "Explicit constraints and strict instructions in the prompt are required to ensure the model produces only the specified JSON schema without conversational filler.",
@@ -1105,7 +1105,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "A teammate is reviewing the team's threat model for a Claude application and has asked you to identify the categories of AI-specific threats that the model should cover. The teammate has already listed traditional web application threats and wants to know what additional categories apply to a Claude application.\n\nWhich AI-specific threat categories would you add?",
     "hint": "AI-specific threats include prompt injection, context data leakage, jailbreaks, and unsafe outputs, which go beyond traditional web application vulnerabilities.",
@@ -1122,7 +1122,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your Claude application returns confident-sounding answers, but occasionally those answers contain factual errors that downstream systems treat as ground truth. The team is concerned about the application's confidence-versus-accuracy gap.\n\nHow would you address the gap?",
     "hint": "Adding validation steps, sourcing requirements, or confidence calibration mitigates the risk of the model producing confident but factually incorrect outputs (hallucinations).",
@@ -1139,7 +1139,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "You are setting up a CI/CD pipeline for a new Claude application. The pipeline needs to run automated checks on every pull request before code can be merged. The CI/CD checks would include...",
     "hint": "Automated tests for the Claude integration along with standard linting ensure that LLM-specific logic and overall code quality are verified on every pull request.",
@@ -1156,7 +1156,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "Your team is choosing how to add a capability to a Claude application. You want to apply the appropriate option, whether built-in tool, custom tool, Skill, or MCP server, based on the use case. You would choose the option that...",
     "hint": "Choosing the right extension mechanism depends on the use case's scope, the need for cross-team reuse, and the specific integration context.",
@@ -1173,7 +1173,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "A teammate has asked you to explain why the team's Claude application is billed for output tokens at a different rate than input tokens. They had assumed the rate was the same for both.\n\nHow would you explain the difference?",
     "hint": "Output tokens are typically billed at a higher rate because token generation (inference) is significantly more compute-intensive than processing input tokens.",
@@ -1190,7 +1190,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your Claude application's prompt was written months ago and has not been updated. The team has discovered through evals that the prompt produces good results on common cases but underperforms on a specific category of inputs that has grown in volume.\n\nHow would you respond?",
     "hint": "Iterating on the prompt specifically for the underperforming category and validating with evaluations ensures the prompt improves without degrading common cases.",
@@ -1207,7 +1207,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "Your Claude application produces good responses for typical inputs but struggles with edge cases. You have several labeled examples of edge-case inputs and the desired response for each. You want to use these examples to improve the model's handling of edge cases.\n\nWhat is the best way to use these examples?",
     "hint": "Adding labeled edge-case examples as few-shot prompts directly teaches the model how to handle those specific patterns accurately.",
@@ -1224,7 +1224,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "A teammate has asked you to explain the difference between context engineering and prompt engineering. They have heard the terms used interchangeably and are unsure how each applies to a Claude application that processes long-running multi-step tasks.\n\nHow would you describe the distinction?",
     "hint": "Prompt engineering focuses on shaping individual model responses, whereas context engineering manages content flow and relevant state across multi-step or multi-turn workflows.",
@@ -1241,7 +1241,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "The product team has described a new Claude feature in business terms: \"agents should help our analysts produce client memos faster.\" You need to convert this into actionable technical requirements for the engineering team. Your first step would be to...",
     "hint": "Translating business goals into concrete functional and infrastructure requirements is the necessary first step before architecture, tool, or model selection.",
@@ -1258,7 +1258,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your Claude application is deployed to development, staging, and production environments. Each environment uses a different model version, different prompt versions, and different plugin dependencies, but the configuration is currently scattered across environment variables, hardcoded values, and undocumented setup scripts.\n\nHow would you manage the configuration?",
     "hint": "Consolidating configuration into a version-controlled system ensures that model versions, prompts, and dependencies are explicitly tracked and consistent per environment.",
@@ -1275,7 +1275,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your team uses several plugins across multiple Claude applications, and a recent plugin update introduced a regression. The team had not been tracking plugin versions, so the team cannot easily identify which version was previously working.\n\nHow would you address this?",
     "hint": "Explicitly tracking plugin versions in the configuration allows the team to pin stable versions and upgrade deliberately, mitigating untrackable regressions.",
@@ -1292,7 +1292,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Prompt & Context Engineering",
     "qType": "choice",
     "question": "A teammate is debugging a Claude application whose system prompt has grown to several hundred lines and now contains overlapping, contradictory, and obsolete instructions.\n\nHow would you advise the teammate?",
     "hint": "Refactoring the system prompt to remove overlapping, contradictory, and obsolete instructions ensures the model receives clear, current, and non-redundant guidance.",
@@ -1309,7 +1309,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "You are designing a Claude application that will process customer support tickets in two stages: a triage stage that classifies tickets and a response stage that drafts replies. The team is debating whether to use a single Claude call that handles both stages or separate Claude calls for each stage.\n\nHow would you structure the application?",
     "hint": "Using separate Claude calls allows each stage to have a focused prompt tailored to its distinct inputs, outputs, and success criteria.",
@@ -1326,7 +1326,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are configuring Claude Code for a new project. The team needs to set permissions, default model selections, and environment-specific behavior at the project level so the configuration is consistent across all developers working on the repository. The Claude Code mechanism you would use is...",
     "hint": "A project-scoped settings.json file ensures that Claude Code configurations like permissions and default models apply consistently across all developers on the repository.",
@@ -1343,7 +1343,7 @@
     ]
   },
   {
-    "topic": "Lesson 4",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "A Claude application is occasionally refusing to answer questions that should be in scope, including questions the application has answered correctly in the past. You want to investigate.\n\nWhat is the first step of your investigation?",
     "hint": "Examining traces of the refused requests is the crucial first step to identify the exact input patterns or context triggers causing the unexpected refusals.",
@@ -1360,7 +1360,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are extending a Claude agent with a capability that needs to be reusable across multiple teams in the organization, with each team able to invoke and use it independently.\n\nHow would you build the capability?",
     "hint": "Skills and MCP servers are specifically designed as modular, purpose-built extensions that can be reused independently by multiple teams.",
@@ -1377,7 +1377,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "A teammate has asked you to explain why your Claude agent's tools include detailed descriptions in the tool definition, even when the tool name is already descriptive. The teammate suggests removing the descriptions to simplify the tool definitions.\n\nHow would you respond?",
     "hint": "The model relies on detailed tool descriptions to understand the tool's purpose and disambiguate it from others, ensuring accurate tool selection.",
@@ -1394,7 +1394,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "You are designing an agent that handles a multi-step research task. You want the agent to break the task into smaller pieces, hand each piece to a focused subagent, and consolidate the results. The agent pattern you would apply is...",
     "hint": "The orchestrator and subagent pattern delegates complex tasks to specialized agents and consolidates their focused outputs.",
@@ -1411,7 +1411,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "You are establishing the guardrail strategy for a Claude application. The team wants to ensure guardrail failure does not expose the application to unsafe behavior. The guardrail strategy would...",
     "hint": "Layering multiple guardrails provides defense-in-depth, ensuring that if one guardrail fails, the application is still protected against unsafe behavior.",
@@ -1428,7 +1428,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "You have just shipped a new Claude-powered application to production. The development phase is complete, and the system is now in active use by internal teams. The next phase of work for this system is...",
     "hint": "Once a system reaches production, it enters the operational phase, which involves active monitoring, incident response, and planning for future evolution.",
@@ -1445,7 +1445,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "A Claude application that worked well in testing is now occasionally returning outputs that mention information not present in the input. The development team initially assumed the model was hallucinating, so they asked you to troubleshoot.\n\nWhat would you do first?",
     "hint": "Examining production traces is the necessary first step to accurately diagnose whether the issue is a hallucination, context loss, or prompt injection before applying fixes.",
@@ -1462,7 +1462,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Agent & Workflow Architecture",
     "qType": "choice",
     "question": "A team has deployed a multi-agent system in which a primary agent decomposes user requests and delegates subtasks to three specialized subagents: one for data retrieval, one for analysis, and one for report generation. In production, the team observes that subagents are making redundant tool calls, occasionally exceeding token budgets, and sometimes producing outputs that contradict each other - all of which the primary agent passes along without catching.\n\nWhat is the most appropriate way to address these failures?",
     "hint": "Strengthening the primary agent's management layer to validate outputs and enforce budgets resolves issues with redundant subagent tool calls and contradictions.",
@@ -1479,7 +1479,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "Your team is integrating Claude into an existing REST API service. The service handles concurrent requests, and you are deciding how to structure the Claude API calls within the existing async codebase.\n\nHow would you structure the Claude calls?",
     "hint": "Using the SDK's async client natively integrates Claude API calls as awaitable operations without blocking the service's async event loop.",
@@ -1496,7 +1496,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "You are deciding between Claude models for a task. The team has identified three relevant tradeoff dimensions: quality, latency, and cost. The right model is the one that...",
     "hint": "Model selection requires a holistic evaluation that balances quality, latency, and cost requirements, as improving one typically trades off against the others.",
@@ -1513,7 +1513,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Claude APIs & Models",
     "qType": "choice",
     "question": "The product team has asked you to choose a Claude model for a new feature. The team has provided functional requirements but has not specified performance, cost, or quality targets. The team's product manager says, \"Use whatever model gives us the best results.\" How would you respond?",
     "hint": "Requesting specific targets for quality, latency, and cost is essential, as 'best results' is subjective and model selection requires deliberate tradeoffs.",
@@ -1530,7 +1530,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "A teammate has asked how to extend Claude Code with a custom Skill that the team can invoke during sessions. The Skill consists of a set of instructions and a few support scripts the team wants Claude to be able to call when the Skill is loaded.\n\nWhere is the right place to define the Skill?",
     "hint": "Defining the Skill in a recognized Skills directory allows Claude Code to automatically discover and load it during sessions.",
@@ -1547,7 +1547,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Testing & Operations",
     "qType": "choice",
     "question": "Your team is debating how to manage the prompts used in your Claude application. Some prompts are checked into the code repository, some live in a separate configuration file, and some are constructed inline at runtime. The result is inconsistent, and a recent prompt change went out without code review.\n\nWhat steps would you take?",
     "hint": "Establishing a single source of truth in version control with required code reviews ensures prompt changes are trackable, consistent, and safe.",
@@ -1564,7 +1564,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "You are choosing between using STDIO-based communication and HTTP-based communication for an MCP server. The server will be invoked by a Claude Code session running locally.\n\nWhich communication pattern would you use?",
     "hint": "STDIO is the most efficient and secure communication pattern for local processes like an MCP server invoked by a local Claude Code session.",
@@ -1581,7 +1581,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Tools, MCP & Claude Code",
     "qType": "choice",
     "question": "Your team's Claude agent has accumulated several customizations that bypass the SDK's defaults, including custom history management, retry logic, and error handling. A new team member has proposed reverting all the customizations to maintain the codebase more easily. The tech lead disagrees and says each customization was added for a reason.\n\nHow would you advise the team?",
     "hint": "Reviewing each customization individually ensures the team preserves necessary custom logic while reverting to SDK defaults where native support has improved.",
@@ -1598,7 +1598,7 @@
     ]
   },
   {
-    "topic": "Lesson 5",
+    "topic": "Security & Guardrails",
     "qType": "choice",
     "question": "Your Claude application's content policy specifies categories of content it should not produce under any circumstance. The application currently has no mechanism to enforce this policy, and content matching these categories is appearing in the application's output.\n\nHow would you enforce the content policy?",
     "hint": "Deterministic output filtering provides a guaranteed, hard control to check responses against content policies before they are exposed to users.",
