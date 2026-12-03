@@ -5,6 +5,7 @@ let state = {
   answered: {},
   scores: { correct: 0, wrong: 0 },
   multiSelections: {},
+  answerOrder: {},
   matchSelections: {},
   matchAnswered: {},
   mode: 'practice',
@@ -33,6 +34,7 @@ function saveState() {
     answered: state.answered,
     scores: state.scores,
     multiSelections: state.multiSelections,
+    answerOrder: state.answerOrder,
     matchSelections: state.matchSelections,
     matchAnswered: state.matchAnswered,
     mode: state.mode,
@@ -55,6 +57,38 @@ function loadState() {
     Object.assign(state, saved);
     return true;
   } catch(e) { return false; }
+}
+
+function shuffleAnswerOptions() {
+  const previousOrder = state.answerOrder || {};
+  const nextOrder = {};
+
+  QUESTIONS.forEach(q => {
+    if (q.type === 'match') return;
+
+    const optionCount = q.options.length;
+    const oldOrder = Array.isArray(previousOrder[q.id]) && previousOrder[q.id].length === optionCount
+      ? previousOrder[q.id]
+      : q.options.map((_, i) => i);
+    const order = q.options.map((_, i) => i);
+
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+
+    if (q.type === 'multi' && Array.isArray(state.multiSelections[q.id])) {
+      state.multiSelections[q.id] = state.multiSelections[q.id]
+        .map(oldIndex => order.indexOf(oldOrder[oldIndex]))
+        .filter(newIndex => newIndex >= 0);
+    }
+
+    q.options = order.map(i => q.options[i]);
+    q.correct = q.correct.map(oldIndex => order.indexOf(oldIndex));
+    nextOrder[q.id] = order;
+  });
+
+  state.answerOrder = nextOrder;
 }
 
 function clearState() {
@@ -831,6 +865,8 @@ function buildStaticUI() {
 // ─── Init ─────────────────────────────────────────────────────────────────────
 function init() {
   const hadSaved = loadState();
+  shuffleAnswerOptions();
+  saveState();
   applyTheme();
   applyFontScale();
   applyModeUI();
